@@ -1,0 +1,85 @@
+# Radar
+
+Radar é um catálogo de séries para descobrir sua próxima história favorita. Pesquise títulos, explore informações de cada série e guarde o que quer assistir em uma lista pessoal.
+
+> Projeto acadêmico de portfólio desenvolvido com React, Vite, Tailwind CSS e React Router.
+
+## Acesso
+
+- **Aplicação publicada:** publicação pendente na Vercel.
+- **Repositório:** [Clay-hush/radar_filmes](https://github.com/Clay-hush/radar_filmes)
+
+## Capturas de tela
+
+Adicione capturas reais da aplicação às pastas abaixo antes de publicar o repositório:
+
+| Desktop | Mobile |
+| --- | --- |
+| `docs/screenshots/radar-desktop.png` | `docs/screenshots/radar-mobile.png` |
+
+Para exibir as imagens no GitHub, salve os arquivos nesses caminhos e substitua a tabela por:
+
+```md
+![Radar em desktop](docs/screenshots/radar-desktop.png)
+![Radar em dispositivo móvel](docs/screenshots/radar-mobile.png)
+```
+
+## Funcionalidades
+
+- Busca de séries com dados da API pública TVmaze.
+- Catálogo inicial para explorar sem precisar pesquisar primeiro.
+- Página individual com sinopse, gêneros, avaliação, status, duração e emissora.
+- Lista de favoritos persistida no navegador com `localStorage`.
+- Estados de carregamento, falha de conexão, busca sem resultados e imagem indisponível.
+- Layout adaptável a telas de celular, tablet e desktop.
+- Navegação por rotas com React Router e redirecionamento SPA para Vercel.
+
+## Tecnologias
+
+- React e Vite
+- Tailwind CSS
+- React Router
+- TVmaze API
+- Lucide React
+
+## Rodar localmente
+
+Pré-requisitos: Node.js e npm instalados.
+
+```bash
+git clone <URL_DO_REPOSITORIO>
+cd radar-series
+npm install
+npm run dev
+```
+
+O Vite mostrará o endereço local no terminal. Para gerar e conferir a versão de produção:
+
+```bash
+npm run build
+npm run preview
+```
+
+## API e créditos
+
+O projeto consulta a [API pública da TVmaze](https://www.tvmaze.com/api), que fornece busca e informações de séries sem chave de API. Os dados e imagens pertencem aos respectivos titulares e são servidos pela TVmaze.
+
+## Publicar na Vercel
+
+1. Envie este projeto para um repositório no GitHub.
+2. Na Vercel, importe esse repositório.
+3. Use `npm run build` como comando de build e `dist` como diretório de saída. A Vercel detecta Vite automaticamente.
+4. Publique e abra tanto a página inicial quanto uma rota direta como `/favoritos` e `/serie/1`. O `vercel.json` deste projeto encaminha as rotas do aplicativo para `index.html`.
+5. Depois da publicação, substitua o estado pendente pelo link de produção e acrescente as capturas de tela.
+
+## Reflexão
+
+Um projeto documentado e publicado transforma o código em algo que outras pessoas conseguem conhecer e experimentar. Ele mostra decisões, cuidado com detalhes e capacidade de levar uma ideia até um produto acessível. Para quem está construindo um portfólio, isso também ajuda a apresentar competências além de uma lista de tecnologias.
+
+O README costuma ser a primeira leitura de um recrutador porque explica rapidamente o propósito do projeto, como executá-lo e onde testá-lo. Uma documentação clara reduz o esforço para avaliar o trabalho e dá contexto às escolhas feitas durante o desenvolvimento.
+
+## Próximos passos
+
+- Adicionar capturas de tela reais para desktop e celular.
+- Substituir os links de exemplo pelo repositório e pelo deploy publicados.
+- Testar a navegação e a busca na URL de produção.
