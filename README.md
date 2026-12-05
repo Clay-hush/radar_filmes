@@ -7,7 +7,7 @@ Radar é um catálogo de séries para descobrir sua próxima história favorita.
 ## Acesso
 
 - **Aplicação publicada:** [https://radar-filmes.vercel.app](https://radar-filmes.vercel.app)
-- 
+  
 ## Funcionalidades
 
 - Busca de séries com dados da API pública TVmaze.
