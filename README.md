@@ -29,6 +29,7 @@ Para exibir as imagens no GitHub, salve os arquivos nesses caminhos e substitua 
 - Busca de séries com dados da API pública TVmaze.
 - Catálogo inicial para explorar sem precisar pesquisar primeiro.
 - Página individual com sinopse, gêneros, avaliação, status, duração e emissora.
+- Tradução automática das sinopses para português brasileiro ao abrir os detalhes; se a tradução falhar, o texto original continua disponível.
 - Lista de favoritos persistida no navegador com `localStorage`.
 - Estados de carregamento, falha de conexão, busca sem resultados e imagem indisponível.
 - Layout adaptável a telas de celular, tablet e desktop.
@@ -62,7 +63,7 @@ npm run preview
 
 ## API e créditos
 
-O projeto consulta a [API pública da TVmaze](https://www.tvmaze.com/api), que fornece busca e informações de séries sem chave de API. Os dados e imagens pertencem aos respectivos titulares e são servidos pela TVmaze.
+O projeto consulta a [API pública da TVmaze](https://www.tvmaze.com/api), que fornece busca e informações de séries sem chave de API. As sinopses são traduzidas sob demanda pela [API MyMemory](https://mymemory.translated.net/doc/spec.php), sem chave; o serviço limita o uso anônimo a 5.000 caracteres por dia. Se a cota diária for atingida ou o serviço estiver indisponível, o Radar exibe a sinopse original e oferece uma nova tentativa. Os dados e imagens pertencem aos respectivos titulares e são servidos pela TVmaze.
 
 ## Publicar na Vercel
 
