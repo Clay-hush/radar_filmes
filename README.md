@@ -48,13 +48,13 @@ Para exibir as imagens no GitHub, salve os arquivos nesses caminhos e substitua 
 Pré-requisitos: Node.js e npm instalados.
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
-cd radar-series
+git clone https://github.com/Clay-hush/radar_filmes.git
+cd radar_filmes
 npm install
 npm run dev
 ```
 
-O Vite mostrará o endereço local no terminal. Para gerar e conferir a versão de produção:
+Abra o endereço que o Vite mostrar no terminal (normalmente `http://localhost:5173`). Não é necessário configurar chave de API. Para gerar e conferir a versão de produção:
 
 ```bash
 npm run build
