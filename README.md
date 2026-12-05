@@ -6,7 +6,7 @@ Radar é um catálogo de séries para descobrir sua próxima história favorita.
 
 ## Acesso
 
-- **Aplicação publicada:** publicação pendente na Vercel.
+- **Aplicação publicada:** [https://radar-filmes.vercel.app](https://radar-filmes.vercel.app)
 - **Repositório:** [Clay-hush/radar_filmes](https://github.com/Clay-hush/radar_filmes)
 
 ## Capturas de tela
@@ -70,7 +70,7 @@ O projeto consulta a [API pública da TVmaze](https://www.tvmaze.com/api), que f
 2. Na Vercel, importe esse repositório.
 3. Use `npm run build` como comando de build e `dist` como diretório de saída. A Vercel detecta Vite automaticamente.
 4. Publique e abra tanto a página inicial quanto uma rota direta como `/favoritos` e `/serie/1`. O `vercel.json` deste projeto encaminha as rotas do aplicativo para `index.html`.
-5. Depois da publicação, substitua o estado pendente pelo link de produção e acrescente as capturas de tela.
+5. Acrescente as capturas de tela reais. O primeiro deploy foi enviado diretamente à Vercel; para que novos envios ao GitHub gerem deploys automáticos, conecte a integração do GitHub à Vercel e associe este repositório ao projeto.
 
 ## Reflexão
 
